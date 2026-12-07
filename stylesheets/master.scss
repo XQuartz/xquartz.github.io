@@ -28,6 +28,32 @@
 // (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 // SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+:root {
+    color-scheme: light dark;
+
+    --fg: #000000;
+    --fg-active: #444444;
+    --fg-muted: #888888;
+    --bg: #ffffff;
+    --bg-nav: #eeeeee;
+    --bg-nav-hover: #dddddd;
+    --bg-code: #eeeeee;
+    --logo-filter: none;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --fg: #e6e6e6;
+        --fg-active: #aaaaaa;
+        --fg-muted: #888888;
+        --bg: #1c1c1e;
+        --bg-nav: #2c2c2e;
+        --bg-nav-hover: #3a3a3c;
+        --bg-code: #2c2c2e;
+        --logo-filter: invert(1) hue-rotate(180deg);
+    }
+}
+
 html {
   font-family: -apple-system, "Helvetica Neue", "Lucida Grande", Helvetica, Arial, FreeSans, sans-serif;
   font-size: 15px;
@@ -36,8 +62,8 @@ html {
 }
 
 body {
-    color: #000000;
-    background-color: #ffffff;
+    color: var(--fg);
+    background-color: var(--bg);
 }
 
 #toplogo {
@@ -55,6 +81,7 @@ body {
         position: relative;
         bottom: -3px;
         height: 48px;
+        filter: var(--logo-filter);
     }
 
     .textlogo {
@@ -65,7 +92,7 @@ body {
 }
 
 #leftnav {
-    background-color: #eeeeee;
+    background-color: var(--bg-nav);
     padding: 0;
     margin: 0;
 
@@ -79,14 +106,14 @@ body {
         display: block;
         width: 100%;
         font-weight: bold;
-        color: #000000;
+        color: var(--fg);
         text-align: center;
         text-decoration: none;
         padding: 14px 4px;
     }
 
     a:hover {
-        background-color: #dddddd;
+        background-color: var(--bg-nav-hover);
     }
 }
 
@@ -103,11 +130,11 @@ h2.title {
     }
 
     a:link, a:visited, a:hover {
-        color: #000000;
+        color: var(--fg);
     }
 
     a:active {
-        color: #444444;
+        color: var(--fg-active);
     }
 
     p {
@@ -120,7 +147,7 @@ h2.title {
         text-align: left;
         font-family: Menlo, Consolas, Courier, Courier New, FreeMono, monospace;
         font-size: 92%;
-        background-color: #eeeeee;
+        background-color: var(--bg-code);
     }
 }
 
@@ -130,6 +157,6 @@ h2.title {
     width: 100%;
     text-align: center;
 
-    color: #888888;
+    color: var(--fg-muted);
     font-size: 60%;
 }
