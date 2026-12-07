@@ -15,7 +15,7 @@ status: prerelease
     * Use AppleGL on macOS 26.6+
     * Fallback on softpipe when llvmpipe is unavailable due to the process not allowing JIT
     * Drop i386 support for llvmpipe
-  * glxgears/glxinfo: Sign with the allow-jit entitlement so mesa's llvmpipe driver can JIT shaders under the hardened runtime
+  * glxgears/glxinfo: Sign with the allow-jit entitlement so mesa's llvmpipe driver can JIT shaders under the hardened runtime ([#529](https://github.com/XQuartz/XQuartz/issues/529))
   * pixman: Enable SIMD and improve optimizations on beta builds ([#494](https://github.com/XQuartz/XQuartz/issues/494))
   * quartz-wm: Fixed `_NET_WM_STATE` cache byte counts ([https://gitlab.freedesktop.org/xorg/app/quartz-wm/-/merge_requests/3](quartz-wm!3))
   * wayland: Wayland is now included in the release
