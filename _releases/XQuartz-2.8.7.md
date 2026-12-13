@@ -27,9 +27,6 @@ status: release
     * Defaults can be overridden by setting environment variables: `MESA_LOADER_DRIVER_OVERRIDE=applegl`, `GALLIUM_DRIVER=llvmpipe`, `GALLIUM_DRIVER=softpipe`, or `LIBGL_ALWAYS_INDIRECT=1`
   * mesa: Updated to 26.3.1
     * Worked around a macOS 26+ bug that can misplace OpenGL surfaces that do not fully cover the containing window ([#513](https://github.com/XQuartz/XQuartz/issues/513))
-    * Fixed a crash in llvmpipe by mapping JIT memory with `MAP_JIT` ([#529](https://github.com/XQuartz/XQuartz/issues/529))
-    * Dropped i386 support for llvmpipe
-  * glxgears/glxinfo: Signed with the allow-jit entitlement so mesa's llvmpipe driver can JIT shaders under the hardened runtime ([#529](https://github.com/XQuartz/XQuartz/issues/529))
   * fontconfig: Updated to 2.18.4 and picked up patches to address excessive font caching on launch ([#503](https://github.com/XQuartz/XQuartz/issues/503))
   * freetype2: Updated to 2.15.0 and enabled `hvf` for x86_64 and arm64 builds
   * libXfont2: Updated to 2.0.10 ([#216](https://github.com/XQuartz/XQuartz/issues/216))
