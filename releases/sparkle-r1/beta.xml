@@ -8,6 +8,14 @@
 
       <item>
          <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+         <title>XQuartz-2.8.8_rc2</title>
+         <sparkle:releaseNotesLink>https://www.xquartz.org/releases/bare/XQuartz-2.8.8_rc2.html</sparkle:releaseNotesLink>
+         <pubDate>Thu, 24 Dec 2026 19:15:04 UTC</pubDate>
+         <enclosure url="https://github.com/XQuartz/XQuartz/releases/download/XQuartz-2.8.8_rc2/XQuartz-2.8.8_rc2.pkg" sparkle:version="2.8.83" sparkle:shortVersionString="XQuartz-2.8.8_rc2" type="application/octet-stream" sparkle:edSignature="Y/v1tfzTOpHUtRLHLtiiWSWpvVjFX/c5jy3CMB84KpETx356swF+yRMoWLVHZ6KINa1aDJwOWjew4Nnfovb0BA==" length="166587727" sparkle:installationType="package" />
+      </item>
+
+      <item>
+         <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
          <title>XQuartz-2.9.0_beta1</title>
          <sparkle:releaseNotesLink>https://www.xquartz.org/releases/bare/XQuartz-2.9.0_beta1.html</sparkle:releaseNotesLink>
          <pubDate>Mon, 14 Dec 2026 20:51:34 UTC</pubDate>
