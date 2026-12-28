@@ -163,7 +163,7 @@ additional patches available from [XQuartz Github](https://github.com/XQuartz/XQ
   * xorg/font/util font-util-1.4.2 (5c92c11482e017fa7210a71b6f44e40042816209)
   * xorg/font/winitzki-cyrillic font-winitzki-cyrillic-1.0.4 (152be3c032eb8f1a5157ae3bbfe1f36876467855)
   * xorg/font/xfree86-type1 font-xfree86-type1-1.0.5 (e2a0089fc5b6404a6ab417ec6b1b75645283358f)
-  * xorg/lib/libAppleWM libAppleWM-1.4.1-19-g27cfdb9 (27cfdb9c023088db7fc630f0b4f2c7245836fd88)
+  * xorg/lib/libAppleWM libAppleWM-1.5.0 (27cfdb9c023088db7fc630f0b4f2c7245836fd88)
   * xorg/lib/libFS libFS-1.0.10-1-g02d5573 (02d557383527f5111c1c1360c9dfd459a2f7eb59)
   * xorg/lib/libICE libICE-1.1.2-3-g47da151 (47da151611e7c914c5a3f69ece8c913597e3aea5)
   * xorg/lib/libSM libSM-1.2.6-3-gc46d313 (c46d313e418a190dfa5197a583fa89797ae5fc8d)
